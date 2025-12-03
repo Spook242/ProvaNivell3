@@ -19,8 +19,8 @@ public class RegistroCervezas {
 
     public List<Cerveza> filtrarAlcohol(int alcohol) {
         return cervezas.stream()
-                .filter(car -> car.getPorcentajeAlcohol() > alcohol)
+                .filter(cerveza -> cerveza.getPorcentajeAlcohol() > alcohol)
                 .collect(Collectors.toList());
     }
 
-    }
+}

@@ -1,6 +1,6 @@
 package provaNivell3;
 
-    public class Lager extends Cerveza {
+    public class Lager extends Cerveza implements Embotellado {
 
         private final int fermentacion;
 
@@ -16,5 +16,10 @@ package provaNivell3;
         @Override
         public String procesoFabricacion() {
             return "Fermentada " + getFermentacion();
+        }
+
+        @Override
+        public String getEmbotelladoInfo() {
+            return getNombre() + " " +"Envasada en lata";
         }
     }

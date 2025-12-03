@@ -1,6 +1,6 @@
 package provaNivell3;
 
-public class Ipa extends Cerveza {
+public class Ipa extends Cerveza implements Embotellado {
 
     private final int lupulo;
 
@@ -16,6 +16,11 @@ public class Ipa extends Cerveza {
     @Override
     public String procesoFabricacion() {
         return "Fabricada con " + getLupulo();
+    }
+
+    @Override
+    public String getEmbotelladoInfo() {
+        return getNombre() + " " + "Envasada en botella";
     }
 }
 
